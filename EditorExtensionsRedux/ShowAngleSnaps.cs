@@ -69,7 +69,7 @@ namespace EditorExtensionsRedux
             if (Event.current.type == EventType.Layout)
             {
                 //_windowRect.yMax = _windowRect.yMin;
-                _windowRect = ClickThruBlocker.GUILayoutWindow(this.GetInstanceID(), _windowRect, WindowContent, Localizer.Format("#LOC_EEX_146"));
+                _windowRect = ClickThruBlocker.GUILayoutWindow(this.GetHashCode(), _windowRect, WindowContent, Localizer.Format("#LOC_EEX_146"));
             }
         }
 
